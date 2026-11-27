@@ -195,7 +195,7 @@ ninja.data = [{
               window.location.href = "/people/arjun-bhagoji/";
             },},{id: "people-chase-jiang",
           title: 'Chase Jiang',
-          description: "Ph.D. Student",
+          description: "Ph.D. 2026",
           section: "People",handler: () => {
               window.location.href = "/people/chase/";
             },},{id: "people-francesco-bronzino",
@@ -215,7 +215,7 @@ ninja.data = [{
               window.location.href = "/people/johann-hugon/";
             },},{id: "people-jonatas-marques",
           title: 'Jonatas Marques',
-          description: "Postdoc",
+          description: "Postdoc, 2023-2025",
           section: "People",handler: () => {
               window.location.href = "/people/jonatas-marques/";
             },},{id: "people-kyle-macmillan",
@@ -253,14 +253,14 @@ ninja.data = [{
           description: "Assistant Professor",
           section: "People",handler: () => {
               window.location.href = "/people/shinan/";
-            },},{id: "people-siddanth-ray",
-          title: 'Siddanth Ray',
+            },},{id: "people-siddhant-ray",
+          title: 'Siddhant Ray',
           description: "Ph.D. Student",
           section: "People",handler: () => {
               window.location.href = "/people/siddanth-ray/";
             },},{id: "people-synthia-wang",
           title: 'Synthia Wang',
-          description: "Ph.D. Student",
+          description: "Ph.D. 2026",
           section: "People",handler: () => {
               window.location.href = "/people/synthia-wang/";
             },},{id: "people-taveesh-sharma",
@@ -323,11 +323,31 @@ ninja.data = [{
           description: "Probe Reduction via Impact-based Shared Measurements",
           section: "Projects",handler: () => {
               window.location.href = "/projects/16-prism/";
+            },},{id: "projects-flowwise",
+          title: 'FlowWise',
+          description: "Stateful fast-slow model serving for streaming traffic intelligence",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/17-flowwise/";
+            },},{id: "projects-cap",
+          title: 'CAP',
+          description: "Context-aware prompting of LLMs for detecting network device misconfigurations",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/18-cap/";
+            },},{id: "projects-generative-active-adaptation",
+          title: 'Generative Active Adaptation',
+          description: "Adapting network intrusion detection to concept drift and class imbalance with minimal labeling",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/19-genadapt/";
             },},{id: "projects-leaf",
           title: 'LEAF',
           description: "Navigating concept drift in cellular networks",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2-leaf/";
+            },},{id: "projects-lofi",
+          title: 'LoFi',
+          description: "Low-cost early application filter based on cached ML decisions",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/20-lofi/";
             },},{id: "projects-netdiffusion",
           title: 'NetDiffusion',
           description: "Protocol-constrained network traffic generation using diffusion models",
@@ -345,7 +365,7 @@ ninja.data = [{
               window.location.href = "/projects/5-traffic-refinery/";
             },},{id: "projects-cato",
           title: 'CATO',
-          description: "End-to-end optimization of ML traffic analysis pipelines",
+          description: "End-to-end optimization of ML-based traffic analysis pipelines",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6-cato/";
             },},{id: "projects-netml",
@@ -355,7 +375,7 @@ ninja.data = [{
               window.location.href = "/projects/7-netml/";
             },},{id: "projects-jiti",
           title: 'JITI',
-          description: "Adaptive ensemble classification for network traffic identification",
+          description: "Dynamic model serving for just-in-time traffic inference",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8-jiti/";
             },},{id: "projects-netssm",
