@@ -47,6 +47,7 @@ SwiftQueue introduces per-packet queue selection using machine learning:
 
 ## Resources
 
+- [Paper (NINeS 2026)](https://doi.org/10.4230/OASIcs.NINeS.2026.24)
 - [arXiv Paper](https://arxiv.org/abs/2410.06112)
 - [GitHub Repository](https://github.com/noise-lab/SwiftQueue)
 
@@ -56,9 +57,10 @@ SwiftQueue introduces per-packet queue selection using machine learning:
 @inproceedings{ray2026swiftqueue,
     title = "{SwiftQueue: Optimizing Low-Latency Applications with Swift Packet Queuing}",
     author = {Siddhant Ray and Xi Jiang and Jack Luo and Nick Feamster and Junchen Jiang},
-    booktitle = {New Ideas in Networked Systems (NiNeS)},
+    booktitle = {New Ideas in Networked Systems (NINeS)},
     year = {2026},
     month = feb,
-    address = {Online}
+    address = {Online},
+    doi = {10.4230/OASIcs.NINeS.2026.24}
 }
 ```

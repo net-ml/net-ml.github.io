@@ -8,7 +8,7 @@ category: Internet Measurement
 github: https://github.com/noise-lab/prism
 ---
 
-![SCRIBE Architecture](/assets/img/prism.png){:class="img-fluid rounded z-depth-1"}
+![PRISM Probe Selection](/assets/img/prism.png){:class="img-fluid rounded z-depth-1"}
 
 ## Overview
 
@@ -41,19 +41,18 @@ PRISM is a follow-up to our previous work on SCRIBE, which regionalizes crowdsou
 
 ## Resources
 
-- [Paper](https://arxiv.org/pdf/2602.03965)
+- [arXiv Paper](https://arxiv.org/abs/2602.03965) (to appear at ACM CoNEXT 2026)
 - [GitHub Repository](https://github.com/noise-lab/prism)
 
 ## Citation
 
 ```bibtex
-@misc{sharma2026moreoptimizingprobeselection,
-    title={Less is More: Optimizing Probe Selection Using Shared Latency Anomalies}, 
-    author={Taveesh Sharma and Andrew Chu and Paul Schmitt and Francesco Bronzino and Nick Feamster and Nicole Marwell},
+@inproceedings{sharma2026lessismore,
+    title={Less is More: Optimizing Probe Selection Using Shared Latency Anomalies},
+    author={Sharma, Taveesh and Chu, Andrew and Schmitt, Paul and Bronzino, Francesco and Marwell, Nicole P. and Feamster, Nick},
+    booktitle={ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)},
     year={2026},
-    eprint={2602.03965},
-    archivePrefix={arXiv},
-    primaryClass={cs.NI},
-    url={https://arxiv.org/abs/2602.03965}, 
+    month=dec,
+    address={Utrecht, The Netherlands}
 }
 ```

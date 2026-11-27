@@ -1,12 +1,14 @@
 ---
 layout: page
 title: Jonatas Marques
-description: Postdoc
+description: Postdoc, 2023-2025
 img: assets/img/jonatas-marques.png
-category: Students
-importance: 10
+category: Alumni
+importance: 3
 ---
 
-**Research Interests:** Programmable networking, machine learning
+**Position:** IPinfo
 
-**Website:** [cs.uchicago.edu/people/jonatas-marques](https://cs.uchicago.edu/people/jonatas-marques/)
+**At NetML:** Postdoctoral Scholar, University of Chicago (2023-2025)
+
+**Research Interests:** Programmable networking, machine learning

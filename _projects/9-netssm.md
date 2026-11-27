@@ -36,7 +36,7 @@ Existing synthetic data generation methods have significant limitations:
 
 - **Multi-Flow Generation**: Captures interactions between multiple, interleaved network flows
 - **State-Aware Modeling**: Reasons about flow-state in sessions to capture traffic characteristics
-- **Long-Duration Sessions**: Processes traces 8x-78x longer than transformer-based approaches
+- **Long-Duration Sessions**: Trains with a context window more than 8x longer, and produces traces up to 78x longer, than existing transformer-based raw packet generators
 - **High Fidelity**: Generates traces with high semantic similarity to real network data
 
 ## Key Features
@@ -56,7 +56,7 @@ Existing synthetic data generation methods have significant limitations:
 
 ## Results
 
-- **8x-78x longer traces** than transformer-based approaches
+- **8x longer training context and up to 78x longer generated traces** than existing transformer-based raw packet generators
 - **Outperforms prior methods** on existing benchmarks
 - **High semantic similarity** to real network data
 - **Protocol compliance** with standard requirements
@@ -64,6 +64,7 @@ Existing synthetic data generation methods have significant limitations:
 
 ## Resources
 
+- [Paper (ACM CoNEXT)](https://doi.org/10.1145/3786289)
 - [arXiv Paper](https://arxiv.org/abs/2503.22663)
 - [GitHub Repository](https://github.com/noise-lab/netssm)
 
@@ -77,7 +78,8 @@ Existing synthetic data generation methods have significant limitations:
 @article{chu2025netssm,
   title={NetSSM: Multi-Flow and State-Aware Network Trace Generation using State-Space Models},
   author={Chu, Andrew and Jiang, Xi and Liu, Shinan and Bhagoji, Arjun and Bronzino, Francesco and Schmitt, Paul and Feamster, Nick},
-  journal={arXiv preprint arXiv:2503.22663},
-  year={2025}
+  journal={Proceedings of the ACM on Networking (CoNEXT)},
+  year={2025},
+  doi={10.1145/3786289}
 }
 ```

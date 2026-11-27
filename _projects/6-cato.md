@@ -1,7 +1,7 @@
 ---
 layout: page
 title: CATO
-description: End-to-end optimization of ML traffic analysis pipelines
+description: End-to-end optimization of ML-based traffic analysis pipelines
 img: assets/img/cato-diagram.png
 importance: 6
 category: Model Serving and Maintenance
@@ -36,15 +36,17 @@ Compared to popular feature optimization techniques:
 
 ## Resources
 
+- [Paper (USENIX NSDI 2025)](https://arxiv.org/abs/2402.06099)
+- [GitHub Repository](https://github.com/stanford-esrg/cato)
 - [Blog Post](/blog/2025/cato/)
 
 ## Citation
 
 ```bibtex
 @article{wan2025cato,
-  title={CATO: End-to-end Optimization of ML Traffic Analysis Pipelines},
+  title={CATO: End-to-End Optimization of ML-Based Traffic Analysis Pipelines},
   author={Wan, Gerry and Liu, Shinan and Bronzino, Francesco and Feamster, Nick and Durumeric, Zakir},
-  journal={USENIX Symposium on Networked Systems Design and Implementation},
+  journal={USENIX Symposium on Networked Systems Design and Implementation (NSDI)},
   year={2025}
 }
 ```

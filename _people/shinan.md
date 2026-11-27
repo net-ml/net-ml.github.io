@@ -7,7 +7,7 @@ category: Faculty
 importance: 4
 ---
 
-**Position:** Assistant Professor
+**Position:** Assistant Professor, University of Hong Kong
 
 **Research Interests:** Activity Recognition, ML
 

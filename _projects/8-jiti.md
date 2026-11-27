@@ -1,7 +1,7 @@
 ---
 layout: page
 title: JITI
-description: Adaptive ensemble classification for network traffic identification
+description: Dynamic model serving for just-in-time traffic inference
 img: assets/img/jiti-thumb.png
 importance: 8
 category: Dynamic Model Execution
@@ -12,7 +12,7 @@ github: https://github.com/noise-lab/JITI
 
 ## Overview
 
-JITI (also known as AC-DC: Adaptive Constraint-Driven Classification) is a framework for adaptive ensemble classification that intelligently balances accuracy and efficiency in network traffic identification by dynamically selecting between multiple classifiers based on system conditions.
+JITI (Just-in-Time Traffic Inference) is a model serving system for fast and accurate network traffic inference in machine learning pipelines that operate on raw packet captures. Offline, JITI builds a curated pool of trained models with varied feature and performance requirements; online, an adaptive scheduler selects the model from the pool that offers the highest accuracy-to-efficiency ratio within system resource limits. JITI appeared at ACM CoNEXT 2025; an earlier version of this work was circulated as AC-DC (Adaptive Ensemble Classification for Network Traffic Identification).
 
 ## The Problem
 
@@ -45,22 +45,26 @@ Existing approaches commit to a single classification method, forcing operators 
 
 ## Results
 
-- **100%+ improvement** in classification performance vs. flow-statistics-only approaches
-- **Comparable accuracy** to state-of-the-art packet-capture classifiers (less than 12.3% lower F1-Score)
-- **150x faster** processing than complex packet-capture methods
+Using traffic application inference as an example task:
+
+- **18% improvement** in inference performance over flow-statistics-based methods
+- **Comparable accuracy** to state-of-the-art packet-capture-based methods (worst-case drop in F1-Score of only 12.3%)
+- **~127x reduction** in average inference decision time relative to packet-capture-based methods
 
 ## Resources
 
+- [Paper (ACM CoNEXT 2025)](https://doi.org/10.1145/3768992)
 - [arXiv Paper](https://arxiv.org/abs/2302.11718)
 - [GitHub Repository](https://github.com/noise-lab/JITI)
 
 ## Citation
 
 ```bibtex
-@article{jiang2023acdc,
-  title={AC-DC: Adaptive Ensemble Classification for Network Traffic Identification},
+@article{jiang2025jiti,
+  title={JITI: Dynamic Model Serving for Just-in-Time Traffic Inference},
   author={Jiang, Xi and Liu, Shinan and Naama, Saloua and Bronzino, Francesco and Schmitt, Paul and Feamster, Nick},
-  journal={arXiv preprint arXiv:2302.11718},
-  year={2023}
+  journal={Proceedings of the ACM on Networking (CoNEXT)},
+  year={2025},
+  doi={10.1145/3768992}
 }
 ```

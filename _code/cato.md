@@ -37,7 +37,7 @@ CATO framework for jointly optimizing predictive performance and systems costs o
 
 ```bibtex
 @article{wan2025cato,
-  title={CATO: End-to-end Optimization of ML Traffic Analysis Pipelines},
+  title={CATO: End-to-End Optimization of ML-Based Traffic Analysis Pipelines},
   author={Wan, Gerry and Liu, Shinan and Bronzino, Francesco and Feamster, Nick and Durumeric, Zakir},
   journal={USENIX NSDI},
   year={2025}

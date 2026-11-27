@@ -35,18 +35,20 @@ Our current research focuses on several key areas:
 
 - **Multimodal Inference**: Combining network data with other signals for robust analysis
   - [AMIR](/projects/#amir): Video quality inference from encrypted traffic
-  - [CAIP](/projects/#caip): LLM-based router misconfiguration detection
+  - [CAP](/projects/#cap): LLM-based network device misconfiguration detection
   - [SwiftQueue](/projects/#swiftqueue): Per-packet latency prediction for L4S queue selection
 
 - **Model Serving and Maintenance**: Balancing model accuracy with systems-level deployment costs
   - [LEAF](/projects/#leaf): Navigating concept drift in cellular networks
   - [CATO](/projects/#cato): End-to-end optimization of ML pipelines
+  - [Generative Active Adaptation](/projects/#generative-active-adaptation): Adapting intrusion detection to concept drift and class imbalance
   - [Traffic Refinery](/projects/#traffic-refinery): Cost-aware data representation
 
 - **Dynamic Model Execution**: Adaptive model selection and scheduling for real-time network analysis
-  - [JITI](/projects/#jiti): Adaptive ensemble classification
-  - [ServeFlow](/projects/#serveflow): Fast-slow model architecture
+  - [JITI](/projects/#jiti): Dynamic model serving for just-in-time traffic inference
+  - [FlowWise](/projects/#flowwise): Stateful fast-slow model serving
   - [Cruise Control](/projects/#cruise-control): Dynamic model selection
+  - [LoFi](/projects/#lofi): Early application filtering based on cached ML decisions
 
 ## Projects
 

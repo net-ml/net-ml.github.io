@@ -4,10 +4,12 @@ title: CAIP
 description: Context-aware iterative prompting for detecting router misconfigurations with LLMs
 img: assets/img/caip-thumb.png
 importance: 10
-category: Multimodal Inference
+category: Archived
 ---
 
 ![CAIP](/assets/img/caip-thumb.png){:class="img-fluid rounded z-depth-1" style="max-width: 500px;"}
+
+> **Update:** This work was published at ACM SIGMETRICS 2026 as **CAP** (Context-Aware Prompting). See the [CAP project page](/projects/18-cap/) for the current description and paper.
 
 ## Overview
 

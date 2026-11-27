@@ -4,10 +4,12 @@ title: ServeFlow
 description: Fast-slow model architecture for network traffic analysis
 img: assets/img/serveflow-thumb.png
 importance: 11
-category: Dynamic Model Execution
+category: Archived
 ---
 
 ![ServeFlow](/assets/img/serveflow-thumb.png){:class="img-fluid rounded z-depth-1" style="max-width: 500px;"}
+
+> **Update:** This work was published at ACM SoCC 2026 as **FlowWise**. See the [FlowWise project page](/projects/17-flowwise/) for the current description, paper, and code.
 
 ## Overview
 
