@@ -210,7 +210,7 @@ ninja.data = [{
               window.location.href = "/people/gerry-wan/";
             },},{id: "people-johann-hugon",
           title: 'Johann Hugon',
-          description: "Ph.D. Student",
+          description: "Ph.D. 2025",
           section: "People",handler: () => {
               window.location.href = "/people/johann-hugon/";
             },},{id: "people-jonatas-marques",
