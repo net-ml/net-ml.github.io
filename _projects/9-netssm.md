@@ -64,7 +64,7 @@ Existing synthetic data generation methods have significant limitations:
 
 ## Resources
 
-- [Paper (ACM CoNEXT)](https://doi.org/10.1145/3786289)
+- [Paper (ACM CoNEXT 2026)](https://doi.org/10.1145/3786289)
 - [arXiv Paper](https://arxiv.org/abs/2503.22663)
 - [GitHub Repository](https://github.com/noise-lab/netssm)
 
@@ -79,7 +79,7 @@ Existing synthetic data generation methods have significant limitations:
   title={NetSSM: Multi-Flow and State-Aware Network Trace Generation using State-Space Models},
   author={Chu, Andrew and Jiang, Xi and Liu, Shinan and Bhagoji, Arjun and Bronzino, Francesco and Schmitt, Paul and Feamster, Nick},
   journal={Proceedings of the ACM on Networking (CoNEXT)},
-  year={2025},
+  year={2026},
   doi={10.1145/3786289}
 }
 ```
