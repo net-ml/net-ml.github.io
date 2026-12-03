@@ -62,7 +62,7 @@ CAIP automates the detection of router misconfigurations through three key innov
 ```bibtex
 @article{jiang2024caip,
   title={CAIP: Detecting Router Misconfigurations with Context-Aware Iterative Prompting of LLMs},
-  author={Jiang, Xi and Gember-Jacobson, Aaron and Feamster, Nick},
+  author={Jiang, Chase and Gember-Jacobson, Aaron and Feamster, Nick},
   journal={arXiv preprint arXiv:2411.14283},
   year={2024}
 }
